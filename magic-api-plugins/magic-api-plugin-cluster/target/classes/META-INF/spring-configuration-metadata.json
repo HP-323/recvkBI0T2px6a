@@ -1,0 +1,18 @@
+{
+  "groups": [
+    {
+      "name": "magic-api.cluster",
+      "type": "org.ssssssss.magicapi.cluster.ClusterConfig",
+      "sourceType": "org.ssssssss.magicapi.cluster.ClusterConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "magic-api.cluster.channel",
+      "type": "java.lang.String",
+      "description": "redis 通道",
+      "sourceType": "org.ssssssss.magicapi.cluster.ClusterConfig"
+    }
+  ],
+  "hints": []
+}

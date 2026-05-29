@@ -1,0 +1,127 @@
+{
+  "groups": [
+    {
+      "name": "magic-api.swagger",
+      "type": "org.ssssssss.magicapi.swagger.SwaggerConfig",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig"
+    },
+    {
+      "name": "magic-api.swagger.api-key-auth",
+      "type": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$ApiKeyAuth",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.swagger.entity.SwaggerEntity.ApiKeyAuth getApiKeyAuth() "
+    },
+    {
+      "name": "magic-api.swagger.basic-auth",
+      "type": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$BasicAuth",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.swagger.entity.SwaggerEntity.BasicAuth getBasicAuth() "
+    },
+    {
+      "name": "magic-api.swagger.concat",
+      "type": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$Concat",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.swagger.entity.SwaggerEntity.Concat getConcat() "
+    },
+    {
+      "name": "magic-api.swagger.oauth2",
+      "type": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$OAuth2",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.swagger.entity.SwaggerEntity.OAuth2 getOauth2() "
+    }
+  ],
+  "properties": [
+    {
+      "name": "magic-api.swagger.api-key-auth.in",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$ApiKeyAuth"
+    },
+    {
+      "name": "magic-api.swagger.api-key-auth.name",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$ApiKeyAuth"
+    },
+    {
+      "name": "magic-api.swagger.api-key-auth.type",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$ApiKeyAuth"
+    },
+    {
+      "name": "magic-api.swagger.basic-auth.type",
+      "type": "java.lang.String",
+      "description": "类型,默认值",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$BasicAuth"
+    },
+    {
+      "name": "magic-api.swagger.concat.email",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$Concat"
+    },
+    {
+      "name": "magic-api.swagger.concat.name",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$Concat"
+    },
+    {
+      "name": "magic-api.swagger.concat.url",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$Concat"
+    },
+    {
+      "name": "magic-api.swagger.description",
+      "type": "java.lang.String",
+      "description": "文档描述",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig"
+    },
+    {
+      "name": "magic-api.swagger.location",
+      "type": "java.lang.String",
+      "description": "资源位置",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig"
+    },
+    {
+      "name": "magic-api.swagger.name",
+      "type": "java.lang.String",
+      "description": "资源名称",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig"
+    },
+    {
+      "name": "magic-api.swagger.oauth2.authorization-url",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.swagger.oauth2.flow",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.swagger.oauth2.scopes",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.swagger.oauth2.token-url",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.swagger.oauth2.type",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.swagger.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.swagger.title",
+      "type": "java.lang.String",
+      "description": "文档标题",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig"
+    },
+    {
+      "name": "magic-api.swagger.version",
+      "type": "java.lang.String",
+      "description": "文档版本",
+      "sourceType": "org.ssssssss.magicapi.swagger.SwaggerConfig"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,133 @@
+{
+  "groups": [
+    {
+      "name": "magic-api.springdoc",
+      "type": "org.ssssssss.magicapi.springdoc.SpringDocConfig",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig"
+    },
+    {
+      "name": "magic-api.springdoc.api-key-auth",
+      "type": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$ApiKeyAuth",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.springdoc.entity.SwaggerEntity.ApiKeyAuth getApiKeyAuth() "
+    },
+    {
+      "name": "magic-api.springdoc.basic-auth",
+      "type": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$BasicAuth",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.springdoc.entity.SwaggerEntity.BasicAuth getBasicAuth() "
+    },
+    {
+      "name": "magic-api.springdoc.concat",
+      "type": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$Concat",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.springdoc.entity.SwaggerEntity.Concat getConcat() "
+    },
+    {
+      "name": "magic-api.springdoc.oauth2",
+      "type": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$OAuth2",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig",
+      "sourceMethod": "public org.ssssssss.magicapi.springdoc.entity.SwaggerEntity.OAuth2 getOauth2() "
+    }
+  ],
+  "properties": [
+    {
+      "name": "magic-api.springdoc.api-key-auth.in",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$ApiKeyAuth"
+    },
+    {
+      "name": "magic-api.springdoc.api-key-auth.name",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$ApiKeyAuth"
+    },
+    {
+      "name": "magic-api.springdoc.api-key-auth.type",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$ApiKeyAuth"
+    },
+    {
+      "name": "magic-api.springdoc.basic-auth.type",
+      "type": "java.lang.String",
+      "description": "类型,默认值",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$BasicAuth"
+    },
+    {
+      "name": "magic-api.springdoc.concat.email",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$Concat"
+    },
+    {
+      "name": "magic-api.springdoc.concat.name",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$Concat"
+    },
+    {
+      "name": "magic-api.springdoc.concat.url",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$Concat"
+    },
+    {
+      "name": "magic-api.springdoc.description",
+      "type": "java.lang.String",
+      "description": "文档描述",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig"
+    },
+    {
+      "name": "magic-api.springdoc.group-name",
+      "type": "java.lang.String",
+      "description": "分组名称",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig"
+    },
+    {
+      "name": "magic-api.springdoc.location",
+      "type": "java.lang.String",
+      "description": "资源位置",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig"
+    },
+    {
+      "name": "magic-api.springdoc.name",
+      "type": "java.lang.String",
+      "description": "资源名称",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig"
+    },
+    {
+      "name": "magic-api.springdoc.oauth2.authorization-url",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.springdoc.oauth2.flow",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.springdoc.oauth2.scopes",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.springdoc.oauth2.token-url",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.springdoc.oauth2.type",
+      "type": "java.lang.String",
+      "sourceType": "org.ssssssss.magicapi.springdoc.entity.SwaggerEntity$OAuth2"
+    },
+    {
+      "name": "magic-api.springdoc.title",
+      "type": "java.lang.String",
+      "description": "文档标题",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig"
+    },
+    {
+      "name": "magic-api.springdoc.version",
+      "type": "java.lang.String",
+      "description": "文档版本",
+      "sourceType": "org.ssssssss.magicapi.springdoc.SpringDocConfig"
+    }
+  ],
+  "hints": []
+}
